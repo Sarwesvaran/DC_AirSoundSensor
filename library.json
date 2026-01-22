@@ -1,0 +1,19 @@
+{
+  "name": "DC_AirSoundSensor",
+  "version": "1.0.0",
+  "description": "Library for STM32 based Smart AQI/Sound Sensor Node",
+  "keywords": ["stm32", "pm2.5", "aqi", "sound", "i2c", "uart"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarwesvaran/DC_AirSoundSensor.git"
+  },
+  "authors": [
+    {
+      "name": "Sarwesvaran",
+      "email": "sarwes1997@gmail.com",
+      "maintainer": true
+    }
+  ],
+  "frameworks": ["arduino"],
+  "platforms": ["espressif32", "atmelavr"]
+}
